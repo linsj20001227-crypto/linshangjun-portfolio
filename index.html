@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0c0b" />
+    <meta
+      name="description"
+      content="林上军的电商视觉设计作品集。大促 KV、店铺首页、商品主图与详情页，结合产品精修、场景合成和 AI 辅助创作。"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      const entryImages = {
+        "#about": "/media/workbench-new-year/sketch.webp",
+        "#work": "/media/portfolio/thermos-geometric-series/section-02-art-01-01.webp",
+      };
+      const entryImage = entryImages[location.hash];
+      if (typeof entryImage === "string") {
+        const preload = document.createElement("link");
+        preload.rel = "preload";
+        preload.as = "image";
+        preload.href = entryImage;
+        preload.fetchPriority = "high";
+        document.head.append(preload);
+      }
+    </script>
+    <title>林上军 · 电商视觉设计师</title>
+    <script type="module" crossorigin src="/assets/index-BU9hYjIs.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DM9sCi2R.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
